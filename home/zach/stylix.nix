@@ -4,7 +4,7 @@
     enable = true;
     autoEnable = false;
     polarity = "dark";
-    base16Scheme = "${pkgs.base16-schemes}/share/themes/stella.yaml";
+    base16Scheme = ./custom-theme.yaml;
     fonts = {
       serif = {
         package = pkgs.noto-fonts;

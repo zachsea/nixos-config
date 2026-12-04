@@ -12,7 +12,7 @@ let
     ln -s ${astroLs}/packages/language-tools/ts-plugin $out/node_modules/@astrojs/ts-plugin
   '';
 
-  codelldb = "${pkgs.vscode-extensions.vadimcn.vscode-lldb}/share/vscode/extensions/vadimcn.vscode-lldb/adapter/codelldb";
+  codelldb = "${pkgs.vscode-extensions.vadimcn.vscode-lldb.adapter}/bin/codelldb";
 
   fallbackTsdk = "${pkgs.vscode-langservers-extracted}/lib/extensions/node_modules/typescript/lib";
   luauPlatform = "standard";

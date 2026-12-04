@@ -88,6 +88,7 @@ in
     (bind "SUPER + SPACE" (exec "noctalia msg panel-toggle launcher"))
     (bind "SUPER + S" (exec "noctalia msg panel-toggle control-center"))
     (bind "SUPER + COMMA" (exec "noctalia msg settings-toggle"))
+    (bind "SUPER + V" (exec "noctalia msg panel-toggle clipboard"))
     (bind "ALT + TAB" (exec "noctalia msg window-switcher"))
     (bind "XF86AudioRaiseVolume" (exec "noctalia msg volume-up"))
     (bind "XF86AudioLowerVolume" (exec "noctalia msg volume-down"))
