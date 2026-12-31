@@ -31,6 +31,8 @@ in
     ../../modules/nixos/smartctl.nix
     ../../modules/nixos/usb.nix
     ../../modules/nixos/fonts.nix
+
+    ../../cmake-lint-fix.nix
   ];
 
   networking.hostName = "fumo";

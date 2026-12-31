@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, config, ... }:
 let
   discord-egl = pkgs.symlinkJoin {
     name = "discord-egl";
@@ -27,4 +27,7 @@ in
     ];
     mimeType = [ "x-scheme-handler/discord" ];
   };
+
+  # discord keeps overwriting with random defaults
+  home.file."${config.xdg.configHome}/discord/settings.json".force = true;
 }
