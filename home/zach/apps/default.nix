@@ -43,6 +43,8 @@ in
     ./reaper.nix
     ./spotify.nix
     ./vlc.nix
+    ./vmstream.nix
+    ./win11-vm.nix
   ];
 
   xdg.mimeApps = {

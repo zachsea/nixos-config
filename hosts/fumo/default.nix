@@ -1,4 +1,9 @@
-{ inputs, stateVersion, ... }:
+{
+  pkgs,
+  inputs,
+  stateVersion,
+  ...
+}:
 let
   host = {
     monitors = {
@@ -32,9 +37,13 @@ in
     ../../modules/nixos/usb.nix
     ../../modules/nixos/fonts.nix
     ../../modules/nixos/usb3hdcap.nix
+    ../../modules/nixos/virtualisation.nix
 
     ../../cmake-lint-fix.nix
   ];
+
+  boot.kernelPackages = pkgs.linuxPackages_latest;
+  boot.kernelModules = [ "kvm-amd" ];
 
   networking.hostName = "fumo";
   time.timeZone = "America/Los_Angeles";
