@@ -31,6 +31,7 @@ in
     ../../modules/nixos/smartctl.nix
     ../../modules/nixos/usb.nix
     ../../modules/nixos/fonts.nix
+    ../../modules/nixos/usb3hdcap.nix
 
     ../../cmake-lint-fix.nix
   ];

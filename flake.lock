@@ -259,6 +259,18 @@
         "type": "github"
       }
     },
+    "mst3367-h": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-vZ88oYl/LgtEA03YaHX119Mywbq5SfBajqkniTvqYQI=",
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/torvalds/linux/36a892d0dc65d9e8720dba821643dd267079a54e/include/media/i2c/mst3367.h"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/torvalds/linux/36a892d0dc65d9e8720dba821643dd267079a54e/include/media/i2c/mst3367.h"
+      }
+    },
     "nix-flatpak": {
       "locked": {
         "lastModified": 1791644268,
@@ -356,12 +368,15 @@
         "disko": "disko",
         "home-manager": "home-manager",
         "lazyvim": "lazyvim",
+        "mst3367-h": "mst3367-h",
         "nix-flatpak": "nix-flatpak",
         "nix-std": "nix-std",
         "nixpkgs": "nixpkgs",
         "pixie-sddm": "pixie-sddm",
         "sops-nix": "sops-nix",
         "stylix": "stylix",
+        "tw9900-h": "tw9900-h",
+        "usb3hdcap": "usb3hdcap",
         "wayimg": "wayimg"
       }
     },
@@ -539,6 +554,34 @@
       "original": {
         "owner": "tinted-theming",
         "repo": "base16-zed",
+        "type": "github"
+      }
+    },
+    "tw9900-h": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-ZwE9YZuAFuVeQ4rOachuOyATtfbBzWruv2+cdOL9n8g=",
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/torvalds/linux/36a892d0dc65d9e8720dba821643dd267079a54e/include/media/i2c/tw9900.h"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/torvalds/linux/36a892d0dc65d9e8720dba821643dd267079a54e/include/media/i2c/tw9900.h"
+      }
+    },
+    "usb3hdcap": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798132524,
+        "narHash": "sha256-Q6GSm0tQQPQjVTutBNr9IMZAwrssqcPkRFhoFzVtLAY=",
+        "owner": "mlaux",
+        "repo": "usb3hdcap",
+        "rev": "f609e5444de0fd2904fb3f7edd99f27631adc38f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mlaux",
+        "repo": "usb3hdcap",
         "type": "github"
       }
     },

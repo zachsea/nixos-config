@@ -35,6 +35,18 @@
       url = "github:zachsea/wayimg";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    usb3hdcap = {
+      url = "github:mlaux/usb3hdcap";
+      flake = false;
+    };
+    mst3367-h = {
+      url = "file+https://raw.githubusercontent.com/torvalds/linux/36a892d0dc65d9e8720dba821643dd267079a54e/include/media/i2c/mst3367.h";
+      flake = false;
+    };
+    tw9900-h = {
+      url = "file+https://raw.githubusercontent.com/torvalds/linux/36a892d0dc65d9e8720dba821643dd267079a54e/include/media/i2c/tw9900.h";
+      flake = false;
+    };
   };
 
   outputs =
